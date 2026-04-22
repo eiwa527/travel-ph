@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TravelPhilippines: Your Travel Companion</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="auth">
+  <div class="page-shell">
+    <header class="masthead">
+      <div>
+        <p class="eyebrow">Airport Operations Platform</p>
+        <h1>TravelPhilippines: Your Travel Companion</h1>
+        <p class="masthead-copy">
+          A role-based scheduling portal for airport passengers, terminal staff, and system administrators.
+        </p>
+      </div>
+      <div class="masthead-actions">
+        <button id="themeToggle" type="button" class="ghost-btn theme-toggle">Dark Mode</button>
+        <div class="flight-pill">Terminal Flow Online</div>
+      </div>
+    </header>
+
+    <main>
+      <section id="authView" class="auth-layout">
+        <article class="showcase-card">
+          <div class="showcase-copy">
+            <p class="section-kicker">What each portal can do</p>
+            <h2>Different users, different responsibilities.</h2>
+            <p>
+              Passengers can request airport services, staff can process and update appointment queues,
+              and admins can manage accounts plus airport notices from one interface.
+            </p>
+          </div>
+
+          <div class="portal-grid">
+            <div class="portal-card passenger">
+              <span class="portal-tag">Passenger</span>
+              <h3>Book appointments</h3>
+              <p>Request special assistance, lost and found help, ticketing support, and more.</p>
+            </div>
+            <div class="portal-card staff">
+              <span class="portal-tag">Staff</span>
+              <h3>Handle the queue</h3>
+              <p>Review requests, assign appointments, update status, and leave service notes.</p>
+            </div>
+            <div class="portal-card admin">
+              <span class="portal-tag">Admin</span>
+              <h3>Manage the system</h3>
+              <p>Create accounts, publish announcements, and monitor platform activity.</p>
+            </div>
+          </div>
+
+          <div class="notice-board">
+            <div class="notice-board-head">
+              <h3>Airport Notices</h3>
+              <span>Live preview</span>
+            </div>
+            <div id="noticePreview" class="notice-list"></div>
+          </div>
+        </article>
+
+        <article class="auth-card">
+          <div class="card-head">
+            <p class="section-kicker">Secure login</p>
+            <h2>Sign in to your portal</h2>
+            <p>Sign in with your account details or create a new passenger account.</p>
+          </div>
+
+          <div class="demo-accounts">
+            <button type="button" class="demo-chip" data-demo-role="user">Passenger demo</button>
+            <button type="button" class="demo-chip" data-demo-role="staff">Staff demo</button>
+            <button type="button" class="demo-chip" data-demo-role="admin">Admin demo</button>
+          </div>
+
+          <form id="loginForm" class="form-card">
+            <label class="field">
+              <span>Username or email</span>
+              <input id="loginIdentifier" name="identifier" type="text" placeholder="Enter your username or email" required>
+            </label>
+
+            <label class="field">
+              <span>Password</span>
+              <input id="loginPassword" name="password" type="password" placeholder="Enter your password" required>
+            </label>
+
+            <label class="field">
+              <span>Portal</span>
+              <select id="loginRole" name="role" required>
+                <option value="user">Passenger Portal</option>
+                <option value="staff">Staff Portal</option>
+                <option value="admin">Admin Portal</option>
+              </select>
+            </label>
+
+            <button type="submit" class="primary-btn wide-btn">Log In</button>
+          </form>
+
+          <div class="divider">
+            <span>Create a passenger account</span>
+          </div>
+
+          <form id="registerForm" class="form-card compact">
+            <label class="field">
+              <span>Full name</span>
+              <input name="fullName" type="text" placeholder="Enter your full name" required>
+            </label>
+
+            <label class="field">
+              <span>Username</span>
+              <input name="username" type="text" placeholder="Choose a username" required>
+            </label>
+
+            <label class="field">
+              <span>Email</span>
+              <input name="email" type="email" placeholder="Enter your email" required>
+            </label>
+
+            <label class="field">
+              <span>Password</span>
+              <input name="password" type="password" placeholder="Create a password" required>
+            </label>
+
+            <button type="submit" class="secondary-btn wide-btn">Create Passenger Account</button>
+          </form>
+
+          <div class="reset-panel">
+            <p class="soft-copy">Need to restore the original system accounts and sample data? This action now requires your reset password.</p>
+            <button id="resetSystemButton" type="button" class="danger-btn wide-btn">Reset System Data</button>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-copy">
+        <p class="section-kicker">Project Team</p>
+        <h3>Meet the builders behind TravelPhilippines</h3>
+        <p class="soft-copy">Click any team member below to open their individual profile page.</p>
+      </div>
+      <div class="footer-team-grid">
+        <a class="footer-member-card leader-card" href="member/leader.html">
+          <span class="footer-role">Leader</span>
+          <strong>Castelo III, Alfonso P.</strong>
+          <p>Project lead and system coordinator</p>
+        </a>
+        <a class="footer-member-card" href="member/member1.html">
+          <span class="footer-role">Member</span>
+          <strong>Valdez, Sarah Jane</strong>
+          <p>Interface and user experience support</p>
+        </a>
+        <a class="footer-member-card" href="member/member2.html">
+          <span class="footer-role">Member</span>
+          <strong>Grande, Jasmine</strong>
+          <p>Functionality and dashboard support</p>
+        </a>
+        <a class="footer-member-card" href="member/member3.html">
+          <span class="footer-role">Member</span>
+          <strong>Dumaya, Jan Erish</strong>
+          <p>Testing and documentation support</p>
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
